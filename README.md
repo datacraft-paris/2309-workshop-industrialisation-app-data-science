@@ -1,4 +1,10 @@
-# DATACRAFT x EKIMETRICS Outbreak Forecasting App
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+
+# INDUSTRIALISATION DE VOTRE APP DATA SCIENCE : QUAND LA BALEINE PART DANS LES NUAGES ! - 2023/09/19
 
 This project provides a simple web application for outbreak forecasting. The application is built using Python and Gradio for the interface. It can be run in a Docker container for ease of deployment.
 
